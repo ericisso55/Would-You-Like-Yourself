@@ -554,6 +554,126 @@
       margin-bottom: 16px;
     }
 
+        /* Module 0: Full Deep-Dive Written Report */
+    .report-section {
+      margin-bottom: 24px;
+      padding-bottom: 22px;
+      border-bottom: 1.5px solid var(--border-soft);
+    }
+    .report-section:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+    .report-kicker {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--primary);
+      background: var(--accent);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .report-h4 {
+      font-size: 1.18rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+      color: var(--text);
+      line-height: 1.3;
+    }
+    .report-p {
+      font-size: 0.94rem;
+      color: var(--text);
+      line-height: 1.68;
+      margin-bottom: 12px;
+    }
+    .report-p:last-child { margin-bottom: 0; }
+    .contrast-table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      border: 1.5px solid var(--border-soft);
+      border-radius: 14px;
+      overflow: hidden;
+      margin-top: 12px;
+      font-size: 0.87rem;
+    }
+    .contrast-table th {
+      background: var(--primary);
+      color: #FFFFFF;
+      text-align: left;
+      padding: 11px 14px;
+      font-weight: 800;
+      font-size: 0.8rem;
+      letter-spacing: 0.02em;
+    }
+    .contrast-table td {
+      padding: 12px 14px;
+      border-top: 1px solid var(--border-soft);
+      vertical-align: top;
+      line-height: 1.5;
+      background: #FFFFFF;
+    }
+    .contrast-table tr:nth-child(even) td {
+      background: var(--bg);
+    }
+    .forensic-card {
+      background: var(--bg);
+      border: 1.5px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+    }
+    .forensic-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 8px;
+    }
+    .forensic-title {
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .forensic-grid {
+      display: grid;
+      gap: 8px;
+      font-size: 0.87rem;
+      line-height: 1.55;
+      color: var(--text);
+    }
+    .forensic-grid strong { color: var(--primary); }
+    .blueprint-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .bp-card {
+      background: var(--bg);
+      border: 1.5px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    .bp-card h5 {
+      font-size: 0.82rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+    .bp-card p {
+      font-size: 0.86rem;
+      color: var(--text);
+      line-height: 1.52;
+    }
+
     /* Module 1: Double Standard Audit */
     .ds-item {
       background: var(--bg);
@@ -815,7 +935,7 @@
         <div class="hero-tag">Full Self-Mirror &amp; Self-Trust Toolkit · $12.99 One-Time</div>
         <h2 style="font-size:1.52rem;font-weight:800;margin-bottom:8px;">Stop Judging Yourself by a Brutal Double Standard—and Fix the Habits That Drain You</h2>
         <p style="font-size:0.92rem;color:var(--muted);">
-          Empty affirmations won't make you like yourself. Unlock 4 concrete, research-backed interactive tools to close your Self-Criticism Gap, clean up "small-doses-only" friction, and rebuild genuine self-respect through kept micro-promises.
+          Empty affirmations won't make you like yourself. Unlock your Full Deep-Dive Psychological Report + 4 concrete, research-backed interactive tools to close your Self-Criticism Gap, clean up "small-doses-only" friction, and rebuild genuine self-respect through kept micro-promises.
         </p>
         <ul class="paywall-list">
           <li>
@@ -854,14 +974,22 @@
         </div>
 
         <div class="tabs">
-          <button class="tab-btn active" onclick="switchTab('tab-ds', this)">1. Double-Standard Audit</button>
-          <button class="tab-btn" onclick="switchTab('tab-friction', this)">2. Friction Debugger</button>
-          <button class="tab-btn" onclick="switchTab('tab-cafe', this)">3. Café Mirror</button>
-          <button class="tab-btn" onclick="switchTab('tab-trust', this)">4. 14-Day Self-Trust</button>
+          <button class="tab-btn active" onclick="switchTab('tab-report', this)">1. Deep-Dive Report</button>
+          <button class="tab-btn" onclick="switchTab('tab-ds', this)">2. Double-Standard Audit</button>
+          <button class="tab-btn" onclick="switchTab('tab-friction', this)">3. Friction Debugger</button>
+          <button class="tab-btn" onclick="switchTab('tab-cafe', this)">4. Café Mirror</button>
+          <button class="tab-btn" onclick="switchTab('tab-trust', this)">5. 14-Day Self-Trust</button>
         </div>
 
-        <!-- TAB 1: DOUBLE STANDARD AUDIT -->
-        <div id="tab-ds" class="card tab-panel active">
+        <!-- TAB 1: FULL DEEP-DIVE WRITTEN REPORT -->
+        <div id="tab-report" class="card tab-panel active">
+          <div id="deepReportContent">
+            <p class="text-muted">Complete the 16-question audit above to generate your full personalized psychological report.</p>
+          </div>
+        </div>
+
+        <!-- TAB 2: DOUBLE STANDARD AUDIT -->
+        <div id="tab-ds" class="card tab-panel">
           <h3 style="font-size:1.25rem;font-weight:800;margin-bottom:6px;">The Double-Standard Audit</h3>
           <div class="explainer">
             <strong>Why you wouldn't survive your own inner critic:</strong> Slide both bars honestly (1 = completely chill, 10 = harsh/unforgiving). Watch your real-time <em>Self-Criticism Gap</em> calculate below.
@@ -1265,8 +1393,168 @@
         `;
       }
 
+      renderDeepReport(avatarKey, title, pFriend, pDose, pDist, dimFriction);
       updateUnlockUI();
       window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    
+    // ===== MODULE 0: FULL DEEP-DIVE WRITTEN REPORT =====
+    function renderDeepReport(avatarKey, title, pFriend, pDose, pDist, dimFriction) {
+      const [fImp, fRel, fCon, fInn] = dimFriction;
+      const ARCHETYPE_REPORTS = {
+        critic: {
+          portrait1: `If a copy of you walked into a coffee shop and sat across from you, your first surprise would be how genuinely warm, observant, and easy to talk to they are. With <strong>${pFriend}% Instant Friend</strong> signals, you bring far more emotional safety to a room than your internal monologue gives you credit for. People tend to drop their guard around you quickly because you actually listen, you notice subtle shifts in mood, and you rarely make others feel small.`,
+          portrait2: `The paradox—and the exact reason you sometimes wonder whether you'd even like yourself—lives almost entirely behind closed doors. Your <strong>Inner Roommate friction (${fInn}/8)</strong> reveals a steep psychological split: you operate like a gracious, forgiving host to everyone else, while acting like a relentless prosecutor toward yourself. When you make a minor social slip or have a low-energy weekend, you don't just note it and move on; you put your entire character on trial.`,
+          portrait3: `Over time, this internal double standard quietly leaks into your relationships. You over-apologize for taking up normal human space, you struggle to receive compliments without deflecting them, and you assume people are secretly annoyed with you when they're simply busy. The work ahead isn't making yourself "more likable"—it's retiring the brutal courtroom inside your head so you can actually enjoy being the person others already appreciate.`,
+          contrasts: [
+            ["You think you came across as awkward or talked too much.", "They walked away thinking you were unusually genuine and refreshing."],
+            ["You feel deeply guilty for needing a quiet weekend to recharge.", "They didn't even notice—or admired that you protect your downtime."],
+            ["You replay a minor mistake at 2 AM as proof you're failing.", "They forgot about it 15 minutes after it happened."],
+            ["You assume a delayed reply means you said something wrong.", "They were just tired, distracted, or stuck in their own inbox."]
+          ],
+          stop: "Stop using self-criticism as a pre-emptive shield. Beating yourself up first does not protect you from rejection—it just guarantees you feel rejected every day.",
+          keep: "Keep your natural warmth, curiosity, and emotional steadiness. Those aren't performative masks; they are your genuine social strengths.",
+          practice: "Use the Double-Standard Audit (Tab 2) whenever you spiral: explicitly grade your mistake on the 'Close Friend' rubric instead of the 'Perfectionist' rubric."
+        },
+        anchor: {
+          portrait1: `If you met yourself at a dinner party, you'd likely walk away thinking: <em>"That's someone I actually want in my corner."</em> Scoring <strong>${pFriend}% Instant Friend</strong> with low internal friction means you have achieved something surprisingly rare—high <strong>self-congruence</strong>. The person you present to the world on a good day and the person you are under ordinary stress are closely aligned.`,
+          portrait2: `In Tory Higgins' Self-Discrepancy framework, chronic self-dislike happens when there is a wide, painful chasm between your Actual Self and your Ought Self. Your results show that gap is relatively narrow. You follow through on small promises, you repair conflict without turning it into a guilt-trip, and your inner voice treats you with basic adult fairness.`,
+          portrait3: `Your main blindspot isn't likability—it's <strong>over-functioning for people who don't match your steadiness</strong>. Because you are reliable and emotionally grounded, you can accidentally attract "low-battery" or high-drama people who lean heavily on your stability without reciprocating. Protecting your bandwidth is how you keep liking yourself long-term.`,
+          contrasts: [
+            ["You feel like you're just doing the bare minimum of being decent.", "Others experience your reliability as a rare, grounding relief."],
+            ["You wonder if you're 'too plain' or not exciting enough.", "People trust you faster because they never have to guess which version of you will show up."],
+            ["You quietly absorb someone else's flakiness to keep things smooth.", "They assume you have infinite patience and keep taking more."],
+            ["You handle a mistake cleanly and move on.", "Others quietly respect your maturity more than if you had never messed up."]
+          ],
+          stop: "Stop shrinking your standards to accommodate people who consistently drain your energy or dodge accountability.",
+          keep: "Keep honoring your small promises—your self-trust is built on boring, consistent follow-through, and it shows.",
+          practice: "Run the Friction Debugger (Tab 3) on any remaining 'Small Doses' habits, and use Tab 5 to lock in one boundary that protects your best energy."
+        },
+        charm: {
+          portrait1: `Sitting across from your Mirror Twin would start off electric. You have genuine spark, humor, and depth—which is why people often feel an immediate pull toward you. Yet your <strong>${pDose}% Small Doses Only</strong> score points to a very specific pattern: you are effortless to enjoy in bursts, but harder to rely on when the novelty wears off and your social battery drops.`,
+          portrait2: `This isn't because you don't care about people. Usually, it's the opposite: you care so much about showing up "at 100%" that the moment you feel drained, overwhelmed, or behind, you vanish from texts, cancel last-minute, or pull back into silence. Inside your head, you're just trying to survive a low-energy week. Across the table, your Mirror Twin experiences that silence as unpredictability.`,
+          portrait3: `Over months, this boom-and-bust cycle quietly erodes your own self-respect too. Every unanswered text thread and broken micro-promise adds a low-grade background hum of guilt. The breakthrough for you isn't forcing yourself to be an extrovert—it's replacing silent disappearing acts with clean, 1-sentence expectation-setting.`,
+          contrasts: [
+            ["You delay replying because you want to write a 'proper, thoughtful' message.", "They read 5 days of silence as quiet disinterest or low priority."],
+            ["You cancel last-minute because you're genuinely wiped out.", "Without a rescheduled date, it feels like plans with them are disposable."],
+            ["You vent intensely during a rough week, then disappear once you feel better.", "They feel used as an emotional pit-stop rather than a mutual friend."],
+            ["You assume they know you still love them despite the radio silence.", "They start pulling back to protect themselves from feeling one-sided."]
+          ],
+          stop: "Stop waiting until you have 'perfect energy' to reply or show up. A messy 1-sentence text today beats a guilt-ridden essay three weeks from now.",
+          keep: "Keep your warmth, humor, and ability to make ordinary hangouts feel alive—people genuinely love your presence when you're in the room.",
+          practice: "Open the Friction Debugger (Tab 3) right now and copy the exact 1-sentence reschedule and late-reply scripts. Then use Tab 5 to rebuild micro-promise trust."
+        },
+        guarded: {
+          portrait1: `If two versions of you sat across from each other at a café, the conversation might be polite, intelligent—and strangely stuck at the surface. With <strong>${pDist}% Quietly Distance</strong> flags, your results reveal a classic Johari Window blindspot: the armor you wear to stay safe looks, from the outside, like coolness, judgment, or disinterest.`,
+          portrait2: `Most guardedness isn't arrogance; it's learned self-protection. Somewhere along the way, your nervous system decided that going first, admitting hurt directly, or being caught off-guard in conflict carried too much risk. So you wait for the other person to initiate, you keep your cards close, and when friction hits, your first instinct is either sharp defensiveness or quiet withdrawal.`,
+          portrait3: `The hidden cost is loneliness in plain sight. You end up feeling like nobody really knows you—while the people around you feel like they're constantly knocking on a locked door. Lowering the drawbridge doesn't mean oversharing your life story; it starts with letting one small, honest signal through before the armor slams shut.`,
+          contrasts: [
+            ["You stay quiet and reserved because you don't want to seem needy or intrusive.", "They assume you're unimpressed with them or don't want to be there."],
+            ["You get defensive in the first 3 seconds because feedback feels like rejection.", "They feel like they have to walk on eggshells around you."],
+            ["You say 'it's fine' while pulling back emotionally to avoid a fight.", "They sense the frostiness and quietly decide it's safer to keep distance."],
+            ["You wait for them to text first so you know they actually care.", "They assume you're too busy and stop reaching out altogether."]
+          ],
+          stop: "Stop treating 'going first' or admitting a small mistake as a loss of leverage. In adult relationships, clean vulnerability reads as confidence, not weakness.",
+          keep: "Keep your discernment and self-sufficiency—you don't need to be friends with everyone, just accessible to the right ones.",
+          practice: "Use the Café Mirror (Tab 4) to practice speaking to yourself without armor, and pick 2 scripts from Tab 3 to replace 'I'm fine' and defensive reflexes."
+        }
+      };
+
+      const rep = ARCHETYPE_REPORTS[avatarKey] || ARCHETYPE_REPORTS.critic;
+
+      const PILLAR_FORENSICS = [
+        {
+          name: '1. First-Impression Energy',
+          score: fImp,
+          low: { what: 'Your social warmth and conversational balance put people at ease quickly.', trigger: 'Watch out for subtly over-accommodating people you don’t actually click with.', shift: 'Let your natural curiosity lead—and save your best energy for people who ask questions back.' },
+          mid: { what: 'You make a solid impression once warmed up, but mild over-explaining or self-deprecation creates static early on.', trigger: 'Moments of brief silence or feeling evaluated by a new group.', shift: 'Drop one self-deprecating joke per hangout and let a normal pause breathe for 3 seconds.' },
+          high: { what: 'Your initial armor is doing too much heavy lifting—people have to work hard to tell if you even like them.', trigger: 'Fear of seeming awkward, intrusive, or rejected if you initiate first.', shift: 'Offer one unprompted warm signal (a direct compliment or a follow-up question) in the first 10 minutes.' }
+        },
+        {
+          name: '2. Reliability & Micro-Habits',
+          score: fRel,
+          low: { what: 'Your follow-through is a quiet superpower. When you say you’ll do something, people can actually count on it.', trigger: 'Saying yes to too many small favors out of habit.', shift: 'Guard your calendar ruthlessly so your reliability stays effortless rather than resentful.' },
+          mid: { what: 'Your intentions are warm, but your execution fluctuates with your energy level—creating "small doses" friction.', trigger: 'Social battery drops, busy weeks, or waiting for the "perfect time" to reply.', shift: 'Adopt the 2-Minute Imperfect Reply rule: send a 1-line check-in instead of letting threads rot.' },
+          high: { what: 'Inconsistent texting, last-minute cancellations, or one-sided venting are quietly draining trust—both with others and with yourself.', trigger: 'Overcommitting when energized, then vanishing out of guilt when depleted.', shift: 'Never cancel without proposing a concrete backup date in the exact same text.' }
+        },
+        {
+          name: '3. Conflict & Accountability',
+          score: fCon,
+          low: { what: 'You handle friction like an adult: you can hear feedback without collapsing into shame or attacking back.', trigger: 'High-stress weeks where patience runs thin.', shift: 'Keep modeling clean repair—it is the single fastest trust-builder in adult life.' },
+          mid: { what: 'You usually reach accountability eventually, but your first-second defensiveness or quiet sulking adds unnecessary heat.', trigger: 'Feeling misunderstood or caught off-guard by a small criticism.', shift: 'Install a 5-second pause before answering: say "Let me sit with that for a second" instead of defending.' },
+          high: { what: 'Conflict is the main fault line where your Mirror Twin would quietly step back—either due to avoidance, passive frostiness, or sharp stress-spillover.', trigger: 'Equating "I made a mistake" with "I am fundamentally flawed."', shift: 'Practice one clean repair sentence: "I didn’t mean it that way, and I hear how it landed. Thanks for telling me."' }
+        },
+        {
+          name: '4. The Inner Roommate',
+          score: fInn,
+          low: { what: 'Your internal voice is reasonably fair—you allow yourself to be human without turning every slip into a verdict.', trigger: 'Major life transitions or comparison spirals.', shift: 'Protect this internal fairness; it’s the foundation of sustainable confidence.' },
+          mid: { what: 'You run a quiet double standard: forgiving toward friends, noticeably stricter and more impatient toward yourself.', trigger: 'Unproductive days, minor work errors, or replaying social moments late at night.', shift: 'Whenever you catch a harsh inner label, translate it into neutral, factual language.' },
+          high: { what: 'Your Inner Roommate is the harshest person in your life. If a real friend spoke to you this way, you would end the friendship immediately.', trigger: 'Perfectionism, fear of letting people down, or equating rest with laziness.', shift: 'Go straight to Tab 2 (Double-Standard Audit) and Tab 4 (Café Mirror) to break this loop with concrete data.' }
+        }
+      ];
+
+      const forensicHTML = PILLAR_FORENSICS.map(p => {
+        const tier = p.score <= 2 ? p.low : (p.score <= 5 ? p.mid : p.high);
+        const badge = p.score <= 2 ? `Strength (${p.score}/8 friction)` : (p.score <= 5 ? `Small-Doses Zone (${p.score}/8)` : `Primary Fault Line (${p.score}/8)`);
+        return `
+          <div class="forensic-card">
+            <div class="forensic-head">
+              <div class="forensic-title">${p.name}</div>
+              <span class="dim-badge">${badge}</span>
+            </div>
+            <div class="forensic-grid">
+              <div><strong>What’s Actually Happening:</strong> ${tier.what}</div>
+              <div><strong>The Hidden Trigger:</strong> ${tier.trigger}</div>
+              <div><strong>Your 1% Shift:</strong> ${tier.shift}</div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('deepReportContent').innerHTML = `
+        <div class="report-section">
+          <div class="report-kicker">Part 1 · The Unfiltered Mirror Portrait</div>
+          <h4 class="report-h4">${title} — What It Actually Feels Like to Sit Across From You</h4>
+          <p class="report-p">${rep.portrait1}</p>
+          <p class="report-p">${rep.portrait2}</p>
+          <p class="report-p">${rep.portrait3}</p>
+        </div>
+
+        <div class="report-section">
+          <div class="report-kicker">Part 2 · The Johari Window Gap</div>
+          <h4 class="report-h4">Inside Your Head vs. Across the Table</h4>
+          <p class="report-p" style="color:var(--muted);font-size:0.88rem;">The exact gap between what you are privately feeling and the signal another person actually receives.</p>
+          <table class="contrast-table">
+            <thead>
+              <tr>
+                <th style="width:50%;">What Happens Inside Your Head</th>
+                <th style="width:50%;">What Your Mirror Twin Experiences</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${rep.contrasts.map(row => `<tr><td>${row[0]}</td><td>${row[1]}</td></tr>`).join('')}
+            </tbody>
+          </table>
+        </div>
+
+        <div class="report-section">
+          <div class="report-kicker">Part 3 · 4-Pillar Forensic Breakdown</div>
+          <h4 class="report-h4">Deep Analysis of Your Four Behavioral Dimensions</h4>
+          <p class="report-p" style="color:var(--muted);font-size:0.88rem;">Scored dynamically from your 16 responses—pinpointing your exact triggers and highest-leverage adjustments.</p>
+          ${forensicHTML}
+        </div>
+
+        <div class="report-section">
+          <div class="report-kicker">Part 4 · Your 30-Day Structural Blueprint</div>
+          <h4 class="report-h4">How to Close the Gap Without Fake Affirmations</h4>
+          <div class="blueprint-grid">
+            <div class="bp-card"><h5>✕ Stop Doing</h5><p>${rep.stop}</p></div>
+            <div class="bp-card"><h5>✓ Keep Doing</h5><p>${rep.keep}</p></div>
+            <div class="bp-card"><h5>→ Practice Next</h5><p>${rep.practice}</p></div>
+          </div>
+        </div>
+      `;
     }
 
     // ===== TABS =====
@@ -1318,14 +1606,33 @@
         wrap.appendChild(div);
       });
 
+      let worstItem = DS_ITEMS[0];
+      let worstGap = -99;
+      DS_ITEMS.forEach(item => {
+        const st = dsState[item.id] || { self: item.self, friend: item.friend };
+        const g = st.self - st.friend;
+        if (g > worstGap) { worstGap = g; worstItem = item; }
+      });
+
       const avgGap = (totalGap / DS_ITEMS.length).toFixed(1);
       const box = document.getElementById('dsVerdict');
       if (avgGap >= 4.0) {
-        box.innerHTML = `<strong>Your Self-Criticism Gap: +${avgGap} points (Severe Double Standard)</strong><br>You are grading yourself on a completely different rubric than the rest of humanity. <em>Rule for this week:</em> Whenever your inner critic speaks, ask out loud: "Would I ever say this sentence to a friend I respect?" If no, downgrade it immediately to the Friend rubric.`;
+        box.innerHTML = `
+          <div style="font-weight:800;font-size:1rem;margin-bottom:6px;">Your Self-Criticism Gap: +${avgGap} pts (Severe Double Standard)</div>
+          <p style="margin-bottom:8px;">You are grading yourself on a completely different rubric than the rest of humanity. Your widest single fault line is <strong>"${worstItem.title}" (+${worstGap} pt gap)</strong>—meaning you grant friends full human context here, while treating your own version as a moral failure.</p>
+          <p><strong>Immediate Cognitive Reframe:</strong> Next time this exact trigger hits, say out loud: <em>"I am currently applying a ${dsState[worstItem.id].self}/10 verdict to a ${dsState[worstItem.id].friend}/10 human moment. Downgrading to the Friend Rubric now."</em></p>
+        `;
       } else if (avgGap >= 2.0) {
-        box.innerHTML = `<strong>Your Self-Criticism Gap: +${avgGap} points (Noticeable Double Standard)</strong><br>You’re reasonably fair overall, but you still tax yourself extra on performance and social slips. Notice which single slider above has the widest gap—that’s your primary self-judgment trigger.`;
+        box.innerHTML = `
+          <div style="font-weight:800;font-size:1rem;margin-bottom:6px;">Your Self-Criticism Gap: +${avgGap} pts (Noticeable Double Standard)</div>
+          <p style="margin-bottom:8px;">You’re reasonably fair overall, but you still tax yourself extra on performance and social slips. Your sharpest blindspot right now is <strong>"${worstItem.title}" (+${worstGap} pt gap)</strong>.</p>
+          <p><strong>Immediate Cognitive Reframe:</strong> Catch the exact moment you start turning that single scenario into an identity statement ("I'm bad at X") and rewrite it as a temporary state ("I had a rough day with X").</p>
+        `;
       } else {
-        box.innerHTML = `<strong>Your Self-Criticism Gap: ${avgGap >= 0 ? '+' : ''}${avgGap} points (Balanced Rubric)</strong><br>Strong emotional fairness—you hold yourself to roughly the same human standard you extend to others. Keep protecting this baseline.`;
+        box.innerHTML = `
+          <div style="font-weight:800;font-size:1rem;margin-bottom:6px;">Your Self-Criticism Gap: ${avgGap >= 0 ? '+' : ''}${avgGap} pts (Balanced Rubric)</div>
+          <p>Strong emotional fairness—you hold yourself to roughly the same human standard you extend to others. Even on your highest item (<strong>"${worstItem.title}"</strong>), your self-judgment stays grounded in reality rather than shame.</p>
+        `;
       }
     }
 
